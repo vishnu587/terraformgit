@@ -22,3 +22,10 @@ module "prod_server" {
   instance_type = "t3.small"
   instance_name = "Prod-Server"
 }
+# Pre-Production Server
+module "preprod_server" {
+  source        = "./modules/ec2"
+  ami_id        = var.ami_id
+  instance_type = "t3.small"
+  instance_name = "PreProd-Server"
+}
