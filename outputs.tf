@@ -19,10 +19,4 @@ output "prod_instance_id" {
 output "prod_public_ip" {
   value = module.prod_server.public_ip
 }
-# Pre-Production Server
-output "preprod_instance_id" {
-  value = module.preprod_server.instance_id
-}
-output "preprod_public_ip" {
-  value = module.preprod_server.public_ip
-}
+
